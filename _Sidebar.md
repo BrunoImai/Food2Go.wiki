@@ -5,5 +5,5 @@
 # [Cronograma Geral](https://github.com/BrunoImai/Food2Go/wiki/Cronograma-Geral)
 # [Prototipação](https://github.com/BrunoImai/Food2Go/wiki/Prototipa%C3%A7%C3%A3o)
 # [Diagramas](https://github.com/BrunoImai/Food2Go/wiki/Diagramas)
-# [Regras de Negócio]()
+# [Regras de Negócio](https://github.com/BrunoImai/Food2Go/wiki/Regras-de-Neg%C3%B3cio)
 # [ReadMe](https://github.com/BrunoImai/Food2Go/wiki/ReadMe)
